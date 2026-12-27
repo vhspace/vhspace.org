@@ -1,0 +1,32 @@
+:root {
+  --bg: #071014;
+  --bg-elevated: #0d1a1f;
+  --surface: #12242b;
+  --ink: #eef4f6;
+  --muted: #b7c6cc;
+  --line: #2a414a;
+  --accent: #3aa0d8;
+  --accent-strong: #1d87c2;
+  --accent-ink: #041018;
+  --focus: #8fd4f5;
+  --danger: #f0b4a8;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+
+  --page: 70rem;
+  --measure: 40rem;
+  --radius: 14px;
+  --header: 4.25rem;
+  --tap: 2.75rem;
+
+  --font-sans: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+}

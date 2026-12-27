@@ -1,4 +1,0 @@
-check_code_change: pnpm
-
-compile:
-  - pnpm install --frozen-lockfile
