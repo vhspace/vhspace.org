@@ -1,12 +1,9 @@
-# dependencies
-node_modules
-
-# sst
-.sst
-.build
-
-# misc
+node_modules/
+dist/
+.astro/
+.playwright-mcp/
+.env
+.env.*
+!.env.example
 .DS_Store
-
-# local env files
-.env*.local
+*.log

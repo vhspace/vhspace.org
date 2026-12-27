@@ -1,0 +1,20 @@
+---
+import { DISCORD_INVITE, SITE_NAME, SITE_SHORT } from "../config/site.ts";
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="/vhs-mark.svg" alt="" width="86" height="36" />
+      <strong>{SITE_NAME}</strong>
+    </div>
+    <p class="fine">
+      Copyleft {year} {SITE_NAME} ({SITE_SHORT}). A community-run online hackerspace.
+    </p>
+    <p class="fine">
+      <a href={DISCORD_INVITE} rel="noopener noreferrer">Join the Discord</a>
+    </p>
+  </div>
+</footer>

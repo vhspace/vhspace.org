@@ -1,0 +1,87 @@
+---
+import Base from "../layouts/Base.astro";
+import DiscordCta from "../components/DiscordCta.tsx";
+import { DISCORD_INVITE, SITE_DESCRIPTION, SITE_NAME } from "../config/site.ts";
+---
+
+<Base title={`${SITE_NAME} | Online makers community`} description={SITE_DESCRIPTION} path="/">
+  <section class="wrap hero">
+    <div>
+      <p class="kicker">Discord community</p>
+      <h1>Virtual HackerSpace</h1>
+      <p class="lede">
+        An online community of makers, hackers, and engineers. We collaborate on projects, share
+        ideas, and help each other build.
+      </p>
+      <div class="actions">
+        <DiscordCta href={DISCORD_INVITE} label="Join the Discord" />
+        <a class="button secondary" href="/#about">What is VHS?</a>
+      </div>
+    </div>
+    <figure class="hero-mark">
+      <img
+        src="/vhs-mark.svg"
+        alt="Virtual HackerSpace mark: stylized eyes flanking the letters VHS"
+        width="3168"
+        height="1320"
+      />
+    </figure>
+  </section>
+
+  <section class="wrap tight" id="about">
+    <div class="section-head">
+      <p class="kicker">About</p>
+      <h2>What a virtual hackerspace is</h2>
+    </div>
+    <p class="muted">
+      A hackerspace is a place where a community forms around making things and sharing knowledge.
+      Physical shops host meetups, classes, and tools such as laser cutters or soldering irons. Those
+      spaces also carry rent, tool upkeep, and the friction that comes with a shared building.
+    </p>
+    <p class="muted">
+      A virtual hackerspace keeps the community and skips the shop. Members collaborate from
+      anywhere, without paying for floor space, maintaining a tool crib, or taking on that overhead.
+    </p>
+  </section>
+
+  <section class="wrap tight" id="participate">
+    <div class="section-head">
+      <p class="kicker">Participate</p>
+      <h2>Ways members take part</h2>
+      <p class="muted">
+        The Discord is the shared workshop. These are the usual ways people show up once they join.
+      </p>
+    </div>
+    <div class="grid cards">
+      <article class="card">
+        <h3>Community Help</h3>
+        <p>Ask or answer technical questions. Get unstuck, or share what you already know.</p>
+      </article>
+      <article class="card">
+        <h3>Hackathons</h3>
+        <p>Join short, focused builds with other members and work through hard problems together.</p>
+      </article>
+      <article class="card">
+        <h3>Build Together</h3>
+        <p>
+          Collaborate on projects, swap notes, and start new work with people who like making things,
+          from software to hardware to a garden bed.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap tight" id="join">
+    <div class="join-panel">
+      <p class="kicker">Join</p>
+      <h2>Meet the community on Discord</h2>
+      <p class="muted">
+        Introduce yourself, share a project, or ask for help. The invite below is the active Virtual
+        HackerSpace server.
+      </p>
+      <div class="actions">
+        <DiscordCta href={DISCORD_INVITE} label="Join the Discord" />
+      </div>
+    </div>
+  </section>
+</Base>

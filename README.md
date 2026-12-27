@@ -1,48 +1,29 @@
-[![Seed Status](https://api.seed.run/vhs/vhspace-org/stages/prod/build_badge)](https://console.seed.run/vhs/vhspace-org)
-
 # Virtual HackerSpace
 
-- React web app ([vhspace.org](https://vhspace.org))
-- Node lambda backend
-- Infrastructure-as-code using the AWS CDK.
+Landing page for the [Virtual HackerSpace](https://vhspace.org) Discord community. Astro 7, TypeScript, Preact, and plain CSS tokens. Static output.
 
-Contributions are welcome! Open a PR.
+This repository does not deploy, change DNS, or provision hosting. AWS Amplify + PR previews wait on explicit approval.
 
-## Quickstart
+## Develop
 
-Assumes you have Node >=16 and AWS credentials configured.
+Requires Node 22+.
 
-```shell
-npm i -g pnpm
-pnpm i
-
-# backend
-pnpm dev  # deploy AWS resources and run sst backend local dev server
-
-# frontend
-pnpm dev:web  # start react local dev server (not connected to local backend)
-
-# if running sst
-pnpm dev:web:sst  # start react local dev server talking to sst backend
+```bash
+npm ci
+npm run dev
 ```
 
-## Contents
+## Checks
 
-### Web
+```bash
+npm run check
+npm test
+npm run build
+npm run check:links
+```
 
-The static react app frontend lives in `web/`
+`npm run check` is `astro check`. `npm test` covers site copy, CI, and the link checker. `npm run build` writes the static site to `dist/`, including `robots.txt`, `sitemap.xml`, and `404.html`. `npm run check:links` inspects that output for internal links, fragments, duplicate IDs, heading hierarchy, landmarks, asset references, crawler files, and `<html lang="en">`.
 
-### Services
+## Community
 
-Backend lambda services are in `services/`
-
-### Stacks
-
-CDK infrastructure as code.
-
-- Route53 - creates hostedzone for vhspace.org and requests ACM certificate
-- Web - builds our react app and creates a CloudFront distribution to host it
-
-### Deployments
-
-Pushes to `main` are deployed by <https://seed.run>
+Join the active Discord: https://discord.gg/RE93FmF6Um

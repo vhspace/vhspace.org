@@ -1,0 +1,18 @@
+---
+import { DISCORD_INVITE, SITE_NAME } from "../config/site.ts";
+import DiscordCta from "./DiscordCta.tsx";
+---
+
+<header class="site-header">
+  <div class="header-bar">
+    <a class="brand" href="/">
+      <img src="/vhs-mark.svg" alt="" width="148" height="62" />
+      <span class="brand-name">{SITE_NAME}</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#about">About</a>
+      <a href="/#participate">Participate</a>
+      <DiscordCta href={DISCORD_INVITE} label="Join Discord" />
+    </nav>
+  </div>
+</header>

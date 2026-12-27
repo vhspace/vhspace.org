@@ -1,0 +1,22 @@
+---
+import Base from "../layouts/Base.astro";
+import DiscordCta from "../components/DiscordCta.tsx";
+import { DISCORD_INVITE } from "../config/site.ts";
+---
+
+<Base
+  title="Page not found | Virtual HackerSpace"
+  description="This page is not on the Virtual HackerSpace site."
+  path="/404"
+  noindex={true}
+>
+  <section class="wrap">
+    <p class="kicker">404</p>
+    <h1>This page is not on vhspace.org</h1>
+    <p class="lede">The link may be old, or the page was never published here.</p>
+    <div class="actions">
+      <a class="button" href="/">Home</a>
+      <DiscordCta href={DISCORD_INVITE} label="Join the Discord" variant="secondary" />
+    </div>
+  </section>
+</Base>
